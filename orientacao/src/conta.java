@@ -37,12 +37,7 @@ public class conta {
         // Altera o estado do objeto atual (this) diminuindo o seu saldo
         saldo -= v;
 
-        // contadestino.depositarValor(v);
-
-        /*
-         * Comunicação entre objetos: Aqui, o objeto atual modifica diretamente o estado
-         * interno do objeto 'contadestino'.
-         */
+        
         contaDestino.saldo += v;
     }
 
