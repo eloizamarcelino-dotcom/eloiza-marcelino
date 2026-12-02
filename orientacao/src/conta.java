@@ -37,7 +37,7 @@ public class conta {
         // Altera o estado do objeto atual (this) diminuindo o seu saldo
         saldo -= v;
 
-        
+
         contaDestino.saldo += v;
     }
 

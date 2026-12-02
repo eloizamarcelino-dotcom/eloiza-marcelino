@@ -5,7 +5,7 @@ public class msotrar {
         // Criando um objeto Endereco
         Endereco endereco1 = new Endereco(
                 "SC",
-                "Blumenau",
+                "Blumenau cidade alterada",
                 "89000000",
                 "Rua XV de Novembro",
                 100
